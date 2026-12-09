@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.google.com.ico",
     "slug": "postfix",
     "status": "degraded",
-    "uptime": "53.58%",
+    "uptime": "53.57%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -16,7 +16,7 @@
     "timeMonth": 89,
     "timeYear": 100,
     "dailyMinutesDown": {
-      "2026-12-09": 637,
+      "2026-12-09": 1072,
       "2026-12-08": 1440,
       "2026-12-07": 1440,
       "2026-12-06": 1440,
@@ -412,19 +412,18 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "imap",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.88%",
-    "uptimeDay": "63.23%",
+    "uptimeDay": "93.39%",
     "uptimeWeek": "86.48%",
-    "uptimeMonth": "82.49%",
+    "uptimeMonth": "82.48%",
     "uptimeYear": "94.67%",
     "time": 264,
-    "timeDay": 247,
-    "timeWeek": 256,
-    "timeMonth": 284,
+    "timeDay": 274,
+    "timeWeek": 261,
+    "timeMonth": 285,
     "timeYear": 274,
     "dailyMinutesDown": {
-      "2026-08-25": 18,
       "2026-08-26": 121,
       "2026-08-29": 239,
       "2026-08-30": 455,
@@ -505,7 +504,8 @@
       "2026-11-28": 16,
       "2026-11-29": 78,
       "2026-12-06": 619,
-      "2026-12-08": 744
+      "2026-12-08": 744,
+      "2026-12-09": 1
     }
   },
   {
@@ -514,11 +514,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/spamassassin.apache.org.ico",
     "slug": "clam-av",
     "status": "degraded",
-    "uptime": "88.01%",
-    "uptimeDay": "36.77%",
+    "uptime": "87.99%",
+    "uptimeDay": "6.58%",
     "uptimeWeek": "7.38%",
     "uptimeMonth": "10.79%",
-    "uptimeYear": "42.75%",
+    "uptimeYear": "42.66%",
     "time": 96,
     "timeDay": 24,
     "timeWeek": 43,
@@ -745,7 +745,7 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1152,
-      "2026-12-09": 637
+      "2026-12-09": 1072
     }
   },
   {
@@ -826,7 +826,7 @@
     "slug": "postgre-sql",
     "status": "up",
     "uptime": "98.97%",
-    "uptimeDay": "63.25%",
+    "uptimeDay": "93.45%",
     "uptimeWeek": "77.99%",
     "uptimeMonth": "83.73%",
     "uptimeYear": "95.09%",
