@@ -16,7 +16,7 @@
     "timeMonth": 88,
     "timeYear": 100,
     "dailyMinutesDown": {
-      "2026-12-11": 827,
+      "2026-12-11": 866,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
       "2026-12-08": 1440,
@@ -516,9 +516,9 @@
     "slug": "clam-av",
     "status": "up",
     "uptime": "87.90%",
-    "uptimeDay": "0.04%",
-    "uptimeWeek": "7.38%",
-    "uptimeMonth": "10.79%",
+    "uptimeDay": "2.75%",
+    "uptimeWeek": "7.77%",
+    "uptimeMonth": "10.88%",
     "uptimeYear": "42.16%",
     "time": 96,
     "timeDay": 20,
@@ -826,11 +826,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "postgre-sql",
     "status": "degraded",
-    "uptime": "98.98%",
-    "uptimeDay": "99.96%",
+    "uptime": "98.97%",
+    "uptimeDay": "97.23%",
     "uptimeWeek": "86.28%",
-    "uptimeMonth": "85.45%",
-    "uptimeYear": "95.11%",
+    "uptimeMonth": "85.36%",
+    "uptimeYear": "95.10%",
     "time": 240,
     "timeDay": 260,
     "timeWeek": 252,
@@ -909,7 +909,7 @@
       "2026-12-04": 266,
       "2026-12-06": 513,
       "2026-12-08": 744,
-      "2026-12-11": 1
+      "2026-12-11": 40
     }
   }
 ]
