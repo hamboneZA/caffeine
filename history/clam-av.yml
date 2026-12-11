@@ -1,7 +1,7 @@
 url: https://spamassassin.apache.org/
-status: degraded
+status: up
 code: 200
-responseTime: 29
-lastUpdated: 2026-12-11T11:55:16.081Z
+responseTime: 10
+lastUpdated: 2026-12-11T13:46:24.905Z
 startTime: 2022-03-03T04:45:46.000Z
 generator: Upptime <https://github.com/upptime/upptime>
