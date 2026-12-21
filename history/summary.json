@@ -16,7 +16,7 @@
     "timeMonth": 83,
     "timeYear": 99,
     "dailyMinutesDown": {
-      "2026-12-21": 292,
+      "2026-12-21": 321,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -524,7 +524,7 @@
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "7.67%",
-    "uptimeYear": "39.73%",
+    "uptimeYear": "39.72%",
     "time": 96,
     "timeDay": 33,
     "timeWeek": 46,
@@ -754,7 +754,7 @@
       "2026-12-11": 826,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
-      "2026-12-21": 292,
+      "2026-12-21": 321,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -836,19 +836,19 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "postgre-sql",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.79%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "71.31%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "71.59%",
     "uptimeMonth": "80.40%",
     "uptimeYear": "94.18%",
     "time": 242,
-    "timeDay": 188,
-    "timeWeek": 255,
-    "timeMonth": 254,
+    "timeDay": 254,
+    "timeWeek": 259,
+    "timeMonth": 256,
     "timeYear": 257,
     "dailyMinutesDown": {
-      "2026-08-25": 77,
+      "2026-08-25": 54,
       "2026-08-26": 314,
       "2026-08-27": 2,
       "2026-08-29": 158,
@@ -926,7 +926,8 @@
       "2026-12-17": 573,
       "2026-12-16": 49,
       "2026-12-20": 102,
-      "2026-12-19": 35
+      "2026-12-19": 35,
+      "2026-12-21": 1
     }
   }
 ]
