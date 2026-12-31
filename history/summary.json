@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.google.com.ico",
     "slug": "postfix",
     "status": "degraded",
-    "uptime": "52.91%",
+    "uptime": "52.90%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -16,7 +16,7 @@
     "timeMonth": 87,
     "timeYear": 95,
     "dailyMinutesDown": {
-      "2026-12-31": 521,
+      "2026-12-31": 1004,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -412,16 +412,16 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "imap",
-    "status": "degraded",
-    "uptime": "98.71%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "86.23%",
-    "uptimeMonth": "82.07%",
-    "uptimeYear": "93.78%",
+    "status": "up",
+    "uptime": "98.69%",
+    "uptimeDay": "66.41%",
+    "uptimeWeek": "81.43%",
+    "uptimeMonth": "80.97%",
+    "uptimeYear": "93.69%",
     "time": 267,
-    "timeDay": 281,
-    "timeWeek": 275,
-    "timeMonth": 278,
+    "timeDay": 272,
+    "timeWeek": 274,
+    "timeMonth": 277,
     "timeYear": 277,
     "dailyMinutesDown": {
       "2026-09-03": 305,
@@ -513,7 +513,7 @@
       "2026-12-27": 412,
       "2026-12-28": 512,
       "2026-12-29": 464,
-      "2026-12-31": 1
+      "2026-12-31": 484
     }
   },
   {
@@ -522,11 +522,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/spamassassin.apache.org.ico",
     "slug": "clam-av",
     "status": "degraded",
-    "uptime": "86.97%",
+    "uptime": "86.96%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "4.44%",
     "uptimeMonth": "3.14%",
-    "uptimeYear": "37.03%",
+    "uptimeYear": "36.94%",
     "time": 96,
     "timeDay": 33,
     "timeWeek": 26,
@@ -773,7 +773,7 @@
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1033,
-      "2026-12-31": 521,
+      "2026-12-31": 1004,
       "2026-12-30": 1440
     }
   },
@@ -846,11 +846,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "postgre-sql",
     "status": "degraded",
-    "uptime": "98.75%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "91.05%",
-    "uptimeMonth": "80.20%",
-    "uptimeYear": "93.94%",
+    "uptime": "98.73%",
+    "uptimeDay": "66.37%",
+    "uptimeWeek": "86.25%",
+    "uptimeMonth": "79.10%",
+    "uptimeYear": "93.85%",
     "time": 244,
     "timeDay": 353,
     "timeWeek": 264,
@@ -939,7 +939,7 @@
       "2026-12-28": 589,
       "2026-12-30": 58,
       "2026-12-29": 254,
-      "2026-12-31": 1
+      "2026-12-31": 484
     }
   }
 ]
