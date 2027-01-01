@@ -16,7 +16,7 @@
     "timeMonth": 86,
     "timeYear": 95,
     "dailyMinutesDown": {
-      "2027-01-01": 362,
+      "2027-01-01": 616,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -412,15 +412,15 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "imap",
-    "status": "degraded",
-    "uptime": "98.69%",
-    "uptimeDay": "37.27%",
-    "uptimeWeek": "77.27%",
-    "uptimeMonth": "80.01%",
-    "uptimeYear": "93.67%",
+    "status": "up",
+    "uptime": "98.68%",
+    "uptimeDay": "26.36%",
+    "uptimeWeek": "74.76%",
+    "uptimeMonth": "79.43%",
+    "uptimeYear": "93.62%",
     "time": 268,
-    "timeDay": 316,
-    "timeWeek": 283,
+    "timeDay": 302,
+    "timeWeek": 282,
     "timeMonth": 280,
     "timeYear": 277,
     "dailyMinutesDown": {
@@ -512,7 +512,7 @@
       "2026-12-28": 512,
       "2026-12-29": 464,
       "2026-12-31": 589,
-      "2027-01-01": 315
+      "2027-01-01": 567
     }
   },
   {
@@ -521,11 +521,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/spamassassin.apache.org.ico",
     "slug": "clam-av",
     "status": "degraded",
-    "uptime": "86.94%",
+    "uptime": "86.93%",
     "uptimeDay": "18.70%",
     "uptimeWeek": "7.11%",
     "uptimeMonth": "3.76%",
-    "uptimeYear": "36.86%",
+    "uptimeYear": "36.81%",
     "time": 96,
     "timeDay": 14,
     "timeWeek": 21,
@@ -774,7 +774,7 @@
       "2026-12-12": 1033,
       "2026-12-31": 1335,
       "2026-12-30": 1440,
-      "2027-01-01": 198
+      "2027-01-01": 451
     }
   },
   {
@@ -847,12 +847,12 @@
     "slug": "postgre-sql",
     "status": "up",
     "uptime": "98.71%",
-    "uptimeDay": "43.42%",
+    "uptimeDay": "50.07%",
     "uptimeWeek": "82.98%",
     "uptimeMonth": "78.34%",
     "uptimeYear": "93.78%",
     "time": 244,
-    "timeDay": 349,
+    "timeDay": 285,
     "timeWeek": 272,
     "timeMonth": 253,
     "timeYear": 258,
