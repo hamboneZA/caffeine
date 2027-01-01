@@ -1,7 +1,7 @@
 url: https://news.ycombinator.com
-status: up
+status: degraded
 code: 200
-responseTime: 295
-lastUpdated: 2027-01-01T02:44:08.652Z
+responseTime: 315
+lastUpdated: 2027-01-01T03:31:59.006Z
 startTime: 2022-03-03T04:45:45.000Z
 generator: Upptime <https://github.com/upptime/upptime>
