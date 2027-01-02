@@ -16,7 +16,7 @@
     "timeMonth": 86,
     "timeYear": 95,
     "dailyMinutesDown": {
-      "2027-01-02": 333,
+      "2027-01-02": 648,
       "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
@@ -412,19 +412,19 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "imap",
-    "status": "up",
-    "uptime": "98.68%",
-    "uptimeDay": "80.40%",
+    "status": "degraded",
+    "uptime": "98.70%",
+    "uptimeDay": "99.95%",
     "uptimeWeek": "74.76%",
     "uptimeMonth": "79.43%",
-    "uptimeYear": "93.62%",
+    "uptimeYear": "93.71%",
     "time": 268,
-    "timeDay": 230,
-    "timeWeek": 279,
+    "timeDay": 247,
+    "timeWeek": 280,
     "timeMonth": 281,
     "timeYear": 277,
     "dailyMinutesDown": {
-      "2026-09-04": 667,
+      "2026-09-04": 221,
       "2026-09-05": 640,
       "2026-09-06": 115,
       "2026-09-07": 416,
@@ -512,7 +512,8 @@
       "2026-12-28": 512,
       "2026-12-29": 464,
       "2026-12-31": 589,
-      "2027-01-01": 567
+      "2027-01-01": 567,
+      "2027-01-02": 1
     }
   },
   {
@@ -521,11 +522,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/spamassassin.apache.org.ico",
     "slug": "clam-av",
     "status": "degraded",
-    "uptime": "86.90%",
+    "uptime": "86.88%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "7.11%",
     "uptimeMonth": "3.76%",
-    "uptimeYear": "36.59%",
+    "uptimeYear": "36.53%",
     "time": 96,
     "timeDay": 44,
     "timeWeek": 22,
@@ -774,7 +775,7 @@
       "2026-12-12": 1033,
       "2026-12-31": 1335,
       "2026-12-30": 1440,
-      "2027-01-02": 333,
+      "2027-01-02": 648,
       "2027-01-01": 1276
     }
   },
@@ -846,20 +847,20 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "postgre-sql",
-    "status": "up",
+    "status": "degraded",
     "uptime": "98.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "82.98%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "82.97%",
     "uptimeMonth": "78.34%",
-    "uptimeYear": "93.78%",
+    "uptimeYear": "93.79%",
     "time": 244,
-    "timeDay": 202,
-    "timeWeek": 270,
-    "timeMonth": 254,
-    "timeYear": 258,
+    "timeDay": 254,
+    "timeWeek": 272,
+    "timeMonth": 255,
+    "timeYear": 259,
     "dailyMinutesDown": {
-      "2026-08-26": 265,
       "2026-08-27": 2,
+      "2026-08-26": 205,
       "2026-08-29": 158,
       "2026-08-31": 693,
       "2026-08-30": 113,
@@ -940,7 +941,8 @@
       "2026-12-28": 589,
       "2026-12-30": 58,
       "2026-12-29": 254,
-      "2026-12-31": 815
+      "2026-12-31": 815,
+      "2027-01-02": 1
     }
   }
 ]
