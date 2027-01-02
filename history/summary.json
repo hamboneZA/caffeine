@@ -5,7 +5,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.google.com.ico",
     "slug": "postfix",
     "status": "degraded",
-    "uptime": "52.85%",
+    "uptime": "52.84%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -16,7 +16,7 @@
     "timeMonth": 86,
     "timeYear": 95,
     "dailyMinutesDown": {
-      "2027-01-02": 648,
+      "2027-01-02": 1028,
       "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
@@ -412,15 +412,15 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "imap",
-    "status": "degraded",
-    "uptime": "98.70%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "74.76%",
-    "uptimeMonth": "79.43%",
-    "uptimeYear": "93.71%",
+    "status": "up",
+    "uptime": "98.68%",
+    "uptimeDay": "73.58%",
+    "uptimeWeek": "70.99%",
+    "uptimeMonth": "78.56%",
+    "uptimeYear": "93.63%",
     "time": 268,
-    "timeDay": 247,
-    "timeWeek": 280,
+    "timeDay": 248,
+    "timeWeek": 279,
     "timeMonth": 281,
     "timeYear": 277,
     "dailyMinutesDown": {
@@ -513,7 +513,7 @@
       "2026-12-29": 464,
       "2026-12-31": 589,
       "2027-01-01": 567,
-      "2027-01-02": 1
+      "2027-01-02": 380
     }
   },
   {
@@ -522,12 +522,12 @@
     "icon": "https://icons.duckduckgo.com/ip3/spamassassin.apache.org.ico",
     "slug": "clam-av",
     "status": "degraded",
-    "uptime": "86.88%",
+    "uptime": "86.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "7.11%",
     "uptimeMonth": "3.76%",
-    "uptimeYear": "36.53%",
-    "time": 96,
+    "uptimeYear": "36.46%",
+    "time": 95,
     "timeDay": 44,
     "timeWeek": 22,
     "timeMonth": 34,
@@ -775,7 +775,7 @@
       "2026-12-12": 1033,
       "2026-12-31": 1335,
       "2026-12-30": 1440,
-      "2027-01-02": 648,
+      "2027-01-02": 1028,
       "2027-01-01": 1276
     }
   },
@@ -847,17 +847,17 @@
     "url": "https://news.ycombinator.com",
     "icon": "https://icons.duckduckgo.com/ip3/news.ycombinator.com.ico",
     "slug": "postgre-sql",
-    "status": "degraded",
-    "uptime": "98.72%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "82.97%",
-    "uptimeMonth": "78.34%",
-    "uptimeYear": "93.79%",
+    "status": "up",
+    "uptime": "98.70%",
+    "uptimeDay": "73.59%",
+    "uptimeWeek": "79.20%",
+    "uptimeMonth": "77.48%",
+    "uptimeYear": "93.72%",
     "time": 244,
-    "timeDay": 254,
-    "timeWeek": 272,
+    "timeDay": 238,
+    "timeWeek": 268,
     "timeMonth": 255,
-    "timeYear": 259,
+    "timeYear": 258,
     "dailyMinutesDown": {
       "2026-08-27": 2,
       "2026-08-26": 205,
@@ -942,7 +942,7 @@
       "2026-12-30": 58,
       "2026-12-29": 254,
       "2026-12-31": 815,
-      "2027-01-02": 1
+      "2027-01-02": 380
     }
   }
 ]
